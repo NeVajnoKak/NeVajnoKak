@@ -130,25 +130,14 @@ My interests span applied AI, full-stack development, system architecture, and t
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NeVajnoKak&amp;bg_color=0D1117&amp;hide_border=true&amp;line=B8BEC7&amp;point=FFFFFF&amp;color=9CA3AF&amp;area=true&amp;area_color=6B7280&amp;custom_title=Contribution%20Activity" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=NeVajnoKak&amp;bg_color=FFFFFF&amp;hide_border=true&amp;line=4B5563&amp;point=111827&amp;color=4B5563&amp;area=true&amp;area_color=9CA3AF&amp;custom_title=Contribution%20Activity" />
-    <img alt="GitHub contribution activity" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NeVajnoKak&amp;bg_color=0D1117&amp;hide_border=true&amp;line=B8BEC7&amp;point=FFFFFF&amp;color=9CA3AF&amp;area=true&amp;area_color=6B7280" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeVajnoKak/NeVajnoKak/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NeVajnoKak/NeVajnoKak/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man contribution graph" width="100%" src="https://raw.githubusercontent.com/NeVajnoKak/NeVajnoKak/output/pacman-contribution-graph.svg" />
   </picture>
-</div>
-
-<details>
-  <summary>More GitHub activity</summary>
   <br />
-  <div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeVajnoKak/NeVajnoKak/output/pacman-contribution-graph-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NeVajnoKak/NeVajnoKak/output/pacman-contribution-graph.svg" />
-      <img alt="Pac-Man contribution graph" width="100%" src="https://raw.githubusercontent.com/NeVajnoKak/NeVajnoKak/output/pacman-contribution-graph.svg" />
-    </picture>
-    <br />
-    <a href="https://gitroll.io/profile/u76iJz8qcIlgfzReQkjMDp21uAK23"><img src="https://gitroll.io/api/badges/profiles/v1/u76iJz8qcIlgfzReQkjMDp21uAK23?theme=midnight" alt="GitRoll profile" /></a>
-  </div>
-</details>
+  <br />
+  <a href="https://gitroll.io/profile/u76iJz8qcIlgfzReQkjMDp21uAK23"><img src="https://gitroll.io/api/badges/profiles/v1/u76iJz8qcIlgfzReQkjMDp21uAK23?theme=midnight" alt="GitRoll profile" /></a>
+</div>
 
 ---
 
