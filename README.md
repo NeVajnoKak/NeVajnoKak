@@ -10,7 +10,7 @@
   <p>Thoughtful code. Useful products. A human touch.</p>
   <p><sub>NEW YORK, USA &nbsp;·&nbsp; M.S. COMPUTER SCIENCE &nbsp;·&nbsp; AI &amp; ML</sub></p>
   <p>
-    <a href="https://portfolio-yerke.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
+    <a href="https://www.erkosho1.com/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
     <a href="https://www.linkedin.com/in/yerke-massainov/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-18181B?style=for-the-badge&amp;logoColor=white" /></a>
     <a href="https://www.uniteblink.com/"><img alt="Unite Blink" src="https://img.shields.io/badge/UNITE_BLINK-18181B?style=for-the-badge" /></a>
     <a href="https://www.behance.net/neevajnokak"><img alt="Behance" src="https://img.shields.io/badge/BEHANCE-18181B?style=for-the-badge&amp;logo=behance&amp;logoColor=white" /></a>
